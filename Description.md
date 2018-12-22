@@ -1,1 +1,1 @@
-toutes les fonctionnalités
+toutes les fonctionnalités,repère visuel,SWOT 
