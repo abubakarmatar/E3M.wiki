@@ -1,1 +1,2 @@
-Description du projet
+Un site internet constitue l'outil de communication le plus moderne dans le web.Son évolution fait que,le besoin de création de sites se fait de plus en plus sentir.C'est pour cette raison que j'ai choisi dans le cadre de mon projet de fin d'année de créer un site web nommé E3M.E3M est une entreprise qui évolue dans le domaine du transport et des produits alimentaire.
+Mon objectif est de permettre à mon partenaire qui est aussi mon frère de bien gérer son entreprise face a la modernisation.
