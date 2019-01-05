@@ -1,1 +1,17 @@
-toutes les fonctionnalités,repère visuel,SWOT 
+Strength:
+_
+_
+_
+Weakness
+_
+_
+_
+_
+Opportunité
+_
+_
+_
+Threat
+_
+_
+_
